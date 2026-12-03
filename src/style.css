@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@layer base{
+  select,::picker(select){
+    appearance: base-select;
+  }
+};
+@custom-variant picker (&::picker(select));
+
+@font-face {
+  font-family: "Brown";
+  src: url("/src/assets/font/Brown-Font/BrownLight%20Regular.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Brown";
+  src: url("/src/assets/font/Brown-Font/Brown%20Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SofiaPro";
+  src: url("/src/assets/font/sofiapro/Fonts/sofiapro-light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-brown: "Brown", sans-serif;
+  --font-sofia-pro: "SofiaPro", sans-serif;
+}
