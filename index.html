@@ -6,9 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>project_3</title>
   </head>
-  <body class="bg-[#f7fdfc]">
+  <body class="bg-[#f7fdfc] items-center ">
     <section
-      class="space-y-3 max-w-5xl px-5 py-5 mx-auto md:flex justify-between items-center my-1"
+      class="space-y-3 max-w-5xl px-5 py-5 my-2 mx-auto md:flex justify-between items-center "
     >
       <div class="space-y-2 my-8">
         <img
@@ -36,8 +36,9 @@
       <div
         class="bg-white rounded-md shadow-[0px_4px_50px_0px_#0408131A] px-5 py-5 font-sofia-pro"
       >
-        <form class="space-y-3">
-          <div class="flex flex-col gap-1">
+        <form class="space-y-6">
+          <div class="flex flex-col md:flex-row gap-6">
+          <div class="flex flex-col gap-1 w-full ">
             <label class="font-bold"> Firstname</label>
             <input
               type="text"
@@ -45,7 +46,7 @@
               class="border border-gray-100 focus-visible:outline-2 outline-offset-0 outline-cyan-500 px-4 py-1 font-light"
             />
           </div>
-          <div class="flex flex-col gap-1">
+          <div class="flex flex-col gap-1 w-full">
             <label class="font-bold"> Lastname</label>
             <input
               type="text"
@@ -53,11 +54,13 @@
               class="border border-gray-100 focus-visible:outline-2 outline-offset-0 outline-cyan-500 px-4 py-1 font-light"
             />
           </div>
-          <div class="flex flex-col gap-1">
+          </div>
+          <div class="flex flex-col md:flex-row gap-6">
+          <div class="flex flex-col gap-1 w-full">
             <label class="font-bold">Gender </label>
             <select
               name="gender"
-              class="border border-gray-100 focus-visible:outline-2 outline-offset-0 outline-cyan-500 px-4 py-1 font-light picker:mt-1 picker:rounded-sm picker:border picker:border-[#F0F0F0] picker:bg-white picker:p-1 picker:shadow-[0px_4px_50px_0px_#0408131A]"
+              class="border border-gray-100 focus-visible:outline-2 outline-offset-0 outline-cyan-500 px-4 py-1 font-light picker:mt-1 picker:rounded-sm picker:border picker:border-[#F0F0F0] picker:bg-white picker:p-1 picker:shadow-[0px_4px_50px_0px_#0408131A] w-full"
             >
               <option value="" disabled selected hidden>Select here</option>
               <option value="male">Male</option>
@@ -65,16 +68,18 @@
               <option value="prefer-not-to-say">prefer-not-to-say</option>
             </select>
           </div>
-          <div class="flex flex-col gap-1">
+          <div class="flex flex-col gap-1 w-full">
             <label class="font-bold"> Date of Birth</label>
             <input
               type="date"
               required
-              class="border border-gray-100 focus-visible:outline-2 outline-offset-0 outline-cyan-500 px-4 py-1 font-light"
+              class="border border-gray-100 focus-visible:outline-2 outline-offset-0 outline-cyan-500 px-4 py-1 font-light w-full"
               placeholder="Select here"
             />
           </div>
-          <div class="flex flex-col gap-1">
+          </div>
+          <div class="flex flex-col md:flex-row gap-6">
+          <div class="flex flex-col gap-1 w-full">
             <label class="font-bold"> Weight (KG)</label>
             <input
               type="number"
@@ -83,7 +88,7 @@
               placeholder="Enter weight"
             />
           </div>
-          <div class="flex flex-col gap-1">
+          <div class="flex flex-col gap-1 w-full">
             <label class="font-bold"> Height (CM)</label>
             <input
               type="number"
@@ -91,6 +96,7 @@
               class="border border-gray-100 focus-visible:outline-2 outline-offset-0 outline-cyan-500 px-4 py-1 font-light"
               placeholder="Enter height..."
             />
+          </div>
           </div>
           <div class="flex flex-col gap-1">
             <label class="font-bold">Activity level</label>
